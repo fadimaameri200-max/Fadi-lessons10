@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>دروس فادي | الجبر • التحليل • الفيزياء • الكيمياء</title>
+<meta name="description" content="أهلاً بكم في موقع فادي. جميع دروس الجبر والتحليل والفيزياء والكيمياء مرتبة من الأول إلى الأخير بصيغة PDF.">
+<meta property="og:title" content="دروس فادي 📚">
+<meta property="og:description" content="دروس الجبر والتحليل والفيزياء والكيمياء مرتبة من الأول إلى الأخير بصيغة PDF.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3a93">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f8fc;--card:#fff;--text:#14213d;--muted:#5b6785;--accent:#1f3a93;--accent2:#e07a1f;--line:#dbe2f0;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1526;--card:#182038;--text:#eef2ff;--muted:#a3aed0;--accent:#8fa8ff;--accent2:#ffb15c;--line:#2a3558;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1526;--card:#182038;--text:#eef2ff;--muted:#a3aed0;--accent:#8fa8ff;--accent2:#ffb15c;--line:#2a3558;color-scheme:dark}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:'Segoe UI',Tahoma,'DejaVu Sans',Arial,sans-serif;line-height:1.7}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;
+background:radial-gradient(circle at 20% 15%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 55%),radial-gradient(circle at 85% 85%,color-mix(in srgb,var(--accent2) 22%,transparent),transparent 50%),var(--bg)}
+.hero .badge{font-size:64px;margin-bottom:6px;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.hero h1{font-size:clamp(28px,7vw,52px);margin:6px 0;color:var(--accent);line-height:1.3}
+.hero h1 b{color:var(--accent2)}
+.hero p{max-width:480px;color:var(--muted);font-size:clamp(15px,3.6vw,19px);margin:8px 0 26px}
+.btn{display:inline-block;text-decoration:none;font:inherit;font-weight:700;font-size:clamp(17px,4.2vw,22px);border:0;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--accent2),#d4561a);padding:14px 34px;border-radius:999px;box-shadow:0 8px 22px rgba(212,86,26,.35);transition:transform .15s}
+.btn:hover{transform:scale(1.05)}.btn:active{transform:scale(.97)}
+
+#app{display:none;max-width:860px;margin:0 auto;padding:18px 14px 40px}
+#app:target{display:block}
+body:has(#app:target) .hero{display:none}
+body.in-app .hero{display:none}
+body.in-app #app{display:block}
+
+header.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+header.top h2{margin:0;font-size:clamp(20px,5vw,28px);color:var(--accent)}
+.actions{display:flex;gap:8px;align-items:center}
+.home,.share-btn{text-decoration:none;font:inherit;font-size:14px;font-weight:600;cursor:pointer;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.share-btn{border-color:var(--accent);color:var(--accent)}
+
+.radio-nav{position:absolute;opacity:0;pointer-events:none}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.tab{font:inherit;cursor:pointer;background:var(--card);color:var(--text);border:1.5px solid var(--line);border-radius:14px;padding:10px 4px;font-weight:700;font-size:clamp(13px,3.4vw,17px);text-align:center;user-select:none;transition:all .15s}
+.tab .ic{display:block;font-size:22px}
+#r0:checked ~ .tabs label[for="r0"],
+#r1:checked ~ .tabs label[for="r1"],
+#r2:checked ~ .tabs label[for="r2"],
+#r3:checked ~ .tabs label[for="r3"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) #r0:checked ~ .tabs label[for="r0"],
+  :root:not([data-theme="light"]) #r1:checked ~ .tabs label[for="r1"],
+  :root:not([data-theme="light"]) #r2:checked ~ .tabs label[for="r2"],
+  :root:not([data-theme="light"]) #r3:checked ~ .tabs label[for="r3"]{color:#0f1526}
+}
+
+.panel{display:none}
+#r0:checked ~ .panels #panel-0,
+#r1:checked ~ .panels #panel-1,
+#r2:checked ~ .panels #panel-2,
+#r3:checked ~ .panels #panel-3{display:block}
+
+.sub{color:var(--muted);margin:0 0 12px;font-size:14px}
+.lesson{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.lesson summary{list-style:none;cursor:pointer;display:flex;gap:12px;align-items:center;padding:13px 14px;font-weight:700}
+.lesson summary::-webkit-details-marker{display:none}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--accent2);color:#fff;display:grid;place-items:center;font-size:15px}
+.body{padding:16px;border-top:1px dashed var(--line);display:flex;justify-content:center;align-items:center}
+.pdf-box{display:flex;align-items:center;justify-content:center;width:100%;padding:16px 20px;border-radius:12px;text-decoration:none;
+background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 12%,var(--bg)),color-mix(in srgb,var(--accent2) 12%,var(--bg)));
+border:1.5px solid var(--accent);color:var(--accent);font:inherit;font-weight:800;font-size:clamp(16px,4vw,19px);
+text-align:center;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.pdf-box:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(31,58,147,.18);background:var(--accent);color:#fff}
+.pdf-box:active{transform:scale(.98)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pdf-box:hover{color:#0f1526}}
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
+</style>
+</head>
+<body>
+<section class="hero" id="hero">
+  <div class="badge">📚</div>
+  <h1>تحياتي، زميلكم <b>فادي</b> 👋</h1>
+  <p>أهلاً بكم في موقعي. هنا تجدون دروس الجبر والتحليل والفيزياء والكيمياء مرتبة من الأول إلى الأخير.</p>
+  <a class="btn" id="go" href="#app">هيا هيا إلى الدروس 🚀</a>
+</section>
+
+<main id="app">
+  <header class="top">
+    <h2>دروس فادي</h2>
+    <div class="actions">
+      <button type="button" class="share-btn" id="shareBtn">مشاركة الرابط 🔗</button>
+      <a class="home" id="back" href="#hero">← الترحيب</a>
+    </div>
+  </header>
+
+  <input class="radio-nav" type="radio" name="subj" id="r0" checked>
+  <input class="radio-nav" type="radio" name="subj" id="r1">
+  <input class="radio-nav" type="radio" name="subj" id="r2">
+  <input class="radio-nav" type="radio" name="subj" id="r3">
+
+  <nav class="tabs" id="tabs">
+    <label class="tab" for="r0"><span class="ic">➗</span>الجبر</label>
+    <label class="tab" for="r1"><span class="ic">📈</span>التحليل</label>
+    <label class="tab" for="r2"><span class="ic">⚛️</span>الفيزياء</label>
+    <label class="tab" for="r3"><span class="ic">🧪</span>الكيمياء</label>
+  </nav>
+
+  <div class="panels">
+    <section class="panel" id="panel-0"><p class="sub">عدد الدروس: 3 — من الأول إلى الأخير</p><details class="lesson"><summary><span class="num">1</span><span>Chapter 1: Sets, Relations, and Applications — المجموعات والعلاقات والتطبيقات</span></summary><div class="body"><a class="pdf-box" href="pdfs/Algebra_Chapter_01_Sets_Relations.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">2</span><span>Chapter 2: The Set of Complex Numbers — مجموعة الأعداد المركبة</span></summary><div class="body"><a class="pdf-box" href="pdfs/Algebra_Chapter_02_Complex_Numbers.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">3</span><span>Chapter 3: Vector Spaces and Linear Applications — الفضاءات الشعاعية والتطبيقات الخطية</span></summary><div class="body"><a class="pdf-box" href="pdfs/Algebra_Chapter_03_Vector_Spaces.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details></section><section class="panel" id="panel-1"><p class="sub">عدد الدروس: 3 — من الأول إلى الأخير</p><details class="lesson"><summary><span class="num">1</span><span>Chapter 1: Set of Real Numbers — مجموعة الأعداد الحقيقية</span></summary><div class="body"><a class="pdf-box" href="pdfs/Analysis_Chapter_01_Real_Numbers.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">2</span><span>Chapter 2: Sequences of Real Numbers — المتتاليات العددية</span></summary><div class="body"><a class="pdf-box" href="pdfs/Analysis_Chapter_02_Sequences.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">3</span><span>Chapter 3: Real Functions of One Real Variable — الدوال الحقيقية لمتغير حقيقي</span></summary><div class="body"><a class="pdf-box" href="pdfs/Analysis_Chapter_03_Real_Functions.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details></section><section class="panel" id="panel-2"><p class="sub">عدد الدروس: 5 — من الأول إلى الأخير</p><details class="lesson"><summary><span class="num">1</span><span>Chapter I: Dimensional Analysis — التحليل البعدي</span></summary><div class="body"><a class="pdf-box" href="pdfs/Physics_Chapter_01_Dimensional_Analysis.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">2</span><span>Chapter II: Vector Calculus — الحساب الشعاعي</span></summary><div class="body"><a class="pdf-box" href="pdfs/Physics_Chapter_02_Vector_Calculus.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">3</span><span>Chapter III: Kinematics of a Material Point — حركية النقطة المادية</span></summary><div class="body"><a class="pdf-box" href="pdfs/Physics_Chapter_03_Kinematics.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">4</span><span>Chapter IV: Dynamics of a Material Point — تحريك النقطة المادية</span></summary><div class="body"><a class="pdf-box" href="pdfs/Physics_Chapter_04_Dynamics.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">5</span><span>Chapter V: Work and Energy — العمل والطاقة</span></summary><div class="body"><a class="pdf-box" href="pdfs/Physics_Chapter_05_Work_and_Energy.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details></section><section class="panel" id="panel-3"><p class="sub">عدد الدروس: 6 — من الأول إلى الأخير</p><details class="lesson"><summary><span class="num">1</span><span>Chapter I: Fundamental Concepts — المفاهيم الأساسية في الكيمياء</span></summary><div class="body"><a class="pdf-box" href="pdfs/Chemistry_Chapter_01_Fundamental_Concepts.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">2</span><span>Chapter II: Main Constituents of Matter — المكونات الأساسية للمادة</span></summary><div class="body"><a class="pdf-box" href="pdfs/Chemistry_Chapter_02_Main_Constituents.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">3</span><span>Chapter III: Radioactivity — النشاط الإشعاعي</span></summary><div class="body"><a class="pdf-box" href="pdfs/Chemistry_Chapter_03_Radioactivity.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">4</span><span>Chapter IV: Electronic Structure of the Atom — البنية الإلكترونية للذرة</span></summary><div class="body"><a class="pdf-box" href="pdfs/Chemistry_Chapter_04_Electronic_Structure.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">5</span><span>Chapter V: Periodic Classification of Elements — التصنيف الدوري للعناصر</span></summary><div class="body"><a class="pdf-box" href="pdfs/Chemistry_Chapter_05_Periodic_Classification.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details><details class="lesson"><summary><span class="num">6</span><span>Chapter VI: Chemical Bonds — الروابط الكيميائية</span></summary><div class="body"><a class="pdf-box" href="pdfs/Chemistry_Chapter_06_Chemical_Bonds.pdf" target="_blank" rel="noopener">ادخل يا وحد ستوت(ة) شوف دروس</a></div></details></section>
+  </div>
+
+  <footer>موقع فادي • الدروس مرتبة من الأول إلى الأخير</footer>
+</main>
+
+<script>
+document.getElementById("go").addEventListener("click", () => {
+  document.body.classList.add("in-app");
+  window.scrollTo(0, 0);
+});
+document.getElementById("back").addEventListener("click", () => {
+  document.body.classList.remove("in-app");
+  window.scrollTo(0, 0);
+});
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const shareUrl = window.location.href.split("#")[0];
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: "دروس فادي 📚", text: "دروس الجبر والتحليل والفيزياء والكيمياء مرتبة من الأول إلى الأخير:", url: shareUrl });
+    } catch (e) {}
+  } else if (navigator.clipboard) {
+    await navigator.clipboard.writeText(shareUrl);
+    const btn = document.getElementById("shareBtn");
+    btn.textContent = "تم نسخ الرابط ✓";
+    setTimeout(() => btn.textContent = "مشاركة الرابط 🔗", 2000);
+  }
+});
+</script>
+</body>
+</html>
